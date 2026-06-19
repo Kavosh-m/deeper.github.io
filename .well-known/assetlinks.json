@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.flutter_deep_link",
+      "sha256_cert_fingerprints": [
+        "0E:8E:BB:B8:1A:9D:5A:78:A5:A9:E4:68:69:88:D4:C1:95:12:DD:7E:36:2A:7A:1A:A3:3B:BB:49:3F:52:E8:E7"
+      ]
+    }
+  }
+]
